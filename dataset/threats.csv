@@ -1,0 +1,19 @@
+threat,affected_asset,likelihood,impact
+Stolen DB credentials -> bulk exfiltration,Customer Database,5,5
+SQL injection on customer lookup,Customer Database,3,5
+Card data interception in transit,Payments Service,3,5
+Payment fraud via replayed tokens,Payments Service,4,4
+Insider snooping on HR salary data,Employee HR Records,3,4
+Leaked secrets in commit history,Source Code Repository,4,4
+Kerberoasting / AD privilege escalation,Active Directory,4,5
+Business email compromise (BEC) phishing,Corporate Email,5,3
+Website defacement,Public Marketing Site,5,4
+Ransomware encrypts primary backups,Backup Storage,3,5
+Exploited unpatched VPN appliance,VPN Gateway,4,4
+Fraudulent journal entry in ERP,Finance ERP,3,5
+Poisoned dependency in build pipeline,CI/CD Pipeline,3,4
+Rogue access point on guest Wi-Fi,Office Wi-Fi,4,2
+Lost / stolen unencrypted laptop,Endpoint Laptops,4,3
+Account takeover on support portal,Customer Support Portal,3,4
+Over-broad analyst access to warehouse,Data Warehouse,3,4
+DDoS against payments endpoint,Payments Service,3,3

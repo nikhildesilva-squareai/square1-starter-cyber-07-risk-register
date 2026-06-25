@@ -1,0 +1,16 @@
+asset,type,owner,data_classification,criticality
+Customer Database,database,Data Platform,restricted,5
+Payments Service,application,Payments,restricted,5
+Employee HR Records,database,People Ops,confidential,4
+Source Code Repository,application,Engineering,confidential,4
+Active Directory,infrastructure,IT,confidential,5
+Corporate Email,application,IT,internal,3
+Public Marketing Site,application,Marketing,public,2
+Backup Storage,infrastructure,IT,confidential,4
+VPN Gateway,network,IT,internal,3
+Finance ERP,application,Finance,restricted,5
+CI/CD Pipeline,application,Engineering,internal,3
+Office Wi-Fi,network,IT,internal,2
+Endpoint Laptops,endpoint,IT,internal,3
+Customer Support Portal,application,Support,confidential,4
+Data Warehouse,database,Data Platform,confidential,4

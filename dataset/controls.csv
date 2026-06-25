@@ -1,0 +1,35 @@
+control,nist_csf,iso_27001_annex_a,protects_asset,status
+Database encryption at rest,Protect,A.8.24,Customer Database,implemented
+Privileged access management,Protect,A.8.2,Customer Database,implemented
+Database activity monitoring,Detect,A.8.16,Customer Database,implemented
+Quarterly access recertification,Identify,A.5.18,Customer Database,partial
+TLS for data in transit,Protect,A.8.24,Payments Service,implemented
+Tokenisation of card data,Protect,A.8.11,Payments Service,implemented
+Fraud anomaly detection,Detect,A.8.16,Payments Service,implemented
+Incident response runbook,Respond,A.5.26,Payments Service,implemented
+MFA on privileged accounts,Protect,A.8.5,Active Directory,implemented
+Tiered admin model,Protect,A.8.2,Active Directory,implemented
+AD audit log review,Detect,A.8.15,Active Directory,partial
+Segregation of duties controls,Protect,A.5.3,Finance ERP,implemented
+Change approval workflow,Protect,A.8.32,Finance ERP,implemented
+ERP transaction monitoring,Detect,A.8.16,Finance ERP,implemented
+Field-level encryption of salary,Protect,A.8.24,Employee HR Records,missing
+HR data access logging,Detect,A.8.15,Employee HR Records,partial
+Secret scanning in CI,Detect,A.8.28,Source Code Repository,missing
+Branch protection + code review,Protect,A.8.4,Source Code Repository,partial
+Immutable / offline backups,Recover,A.8.13,Backup Storage,missing
+Backup restore testing,Recover,A.8.13,Backup Storage,partial
+Anti-phishing email filtering,Protect,A.8.23,Corporate Email,implemented
+Security awareness training,Protect,A.6.3,Corporate Email,partial
+Web application firewall,Protect,A.8.20,Public Marketing Site,partial
+CDN with DDoS protection,Protect,A.8.20,Public Marketing Site,implemented
+VPN appliance patch management,Protect,A.8.8,VPN Gateway,partial
+VPN connection logging,Detect,A.8.15,VPN Gateway,implemented
+Dependency vulnerability scanning,Identify,A.8.8,CI/CD Pipeline,partial
+Signed build artifacts,Protect,A.8.28,CI/CD Pipeline,missing
+Full-disk encryption,Protect,A.8.24,Endpoint Laptops,implemented
+Endpoint detection & response,Detect,A.8.16,Endpoint Laptops,partial
+MFA for support agents,Protect,A.8.5,Customer Support Portal,implemented
+Session timeout + lockout,Protect,A.8.5,Customer Support Portal,missing
+Row-level access policies,Protect,A.8.3,Data Warehouse, Partial 
+Warehouse query auditing,Detect,A.8.15,Data Warehouse,implemented
